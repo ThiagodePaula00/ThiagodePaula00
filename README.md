@@ -10,8 +10,10 @@ I enjoy learning how things work under the hood and constantly improving my deve
 ### 🛠️ Tech Stack
 
 ### Frontend: HTML | CSS | Tailwind Css | JavaScript | TypeScript | React | Next.js
-### Backend: Node.js | NestJS | REST APIs
-### Database & Tools: MySQL | Git | Docker
+### Backend & Infrastructure: Node.js | NestJS | REST APIs | Redis | BullMQ 
+### Database & Tools: PostgreSQL | MySQL | Git | Docker
+
+### **Currently Exploring:** Rust | Axum
 
 ---
 
@@ -20,6 +22,11 @@ I enjoy learning how things work under the hood and constantly improving my deve
 Building projects to strengthen my skills in full-stack web development.
 
 ---
+
+### 🏆 Features Projects
+
+[ZENϕ](https://github.com/ThiagodePaula00/ZENPHI)
+[Temple of no Importance](https://github.com/ThiagodePaula00/Temple-of-No-Importance)
 
 ### 📫 Let's Connect
 
