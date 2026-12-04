@@ -25,8 +25,8 @@ Building projects to strengthen my skills in full-stack web development.
 
 ### 🏆 Features Projects
 
-[ZENϕ](https://github.com/ThiagodePaula00/ZENPHI)
-[Temple of no Importance](https://github.com/ThiagodePaula00/Temple-of-No-Importance)
+* [ZENϕ](https://github.com/ThiagodePaula00/ZENPHI)
+* [Temple of no Importance](https://github.com/ThiagodePaula00/Temple-of-No-Importance)
 
 ### 📫 Let's Connect
 
